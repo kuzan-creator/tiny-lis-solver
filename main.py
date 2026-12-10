@@ -1,5 +1,5 @@
 import os,bisect
-i=os.listdir('/input')[0]
+i,=os.listdir('/input')
 a=map(int,open('/input/'+i).read().split())
 w=open('/output/'+i[:-2]+'out','w')
 for _ in range(next(a)):
